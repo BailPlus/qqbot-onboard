@@ -1,6 +1,6 @@
 [project]
 name = "qqbot-onboard"
-version = "1.0"
+version = "1.0.1"
 description = "QQ机器人扫码连接SDK"
 readme = "README.md"
 authors = [
